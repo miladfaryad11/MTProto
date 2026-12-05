@@ -1,397 +1,478 @@
 [
     {
-        "server": "94.184.32.116.best-domain.ir",
-        "port": 4443,
-        "secret": "ee79e7010200010007f0030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=94.184.32.116.best-domain.ir&port=4443&secret=ee79e7010200010007f0030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+        "server": "for-iran.goooalir.co.uk",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=for-iran.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
         "status": "Online",
-        "latency": 155
+        "latency": 119
     },
     {
-        "server": "94.184.32.117.best-domain.ir",
-        "port": 4443,
-        "secret": "ee79e7010200010007f0030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=94.184.32.117.best-domain.ir&port=4443&secret=ee79e7010200010007f0030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+        "server": "17.masi.ir.he6fhd.ru",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=17.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09",
         "status": "Online",
-        "latency": 185
+        "latency": 120
     },
     {
-        "server": "94.184.32.118.best-domain.ir",
-        "port": 4443,
-        "secret": "ee79e7010200010007f0030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=94.184.32.118.best-domain.ir&port=4443&secret=ee79e7010200010007f0030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+        "server": "89.167.12.40",
+        "port": 443,
+        "secret": "ee251e38db136e1ce2047237c71e5e1e866d6963726f736f66742e636f6d",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=89.167.12.40&port=443&secret=ee251e38db136e1ce2047237c71e5e1e866d6963726f736f66742e636f6d",
         "status": "Online",
-        "latency": 411
+        "latency": 122
     },
     {
-        "server": "Rudmoain.co.uk.",
+        "server": "ii0000.ir.ir.ir.meli-n12.info",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=ii0000.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+        "status": "Online",
+        "latency": 285
+    },
+    {
+        "server": "82.27.116.189",
+        "port": 20008,
+        "secret": "eef46454375b529b922dbf13fea69aec0b7777772e6d6963726f736f66742e636f6d",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=82.27.116.189&port=20008&secret=eef46454375b529b922dbf13fea69aec0b7777772e6d6963726f736f66742e636f6d",
+        "status": "Online",
+        "latency": 477
+    },
+    {
+        "server": "82.27.116.185",
+        "port": 20006,
+        "secret": "ee07baf642ff3822b53292618d9b1d2eda7777772e6d6963726f736f66742e636f6d",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=82.27.116.185&port=20006&secret=ee07baf642ff3822b53292618d9b1d2eda7777772e6d6963726f736f66742e636f6d",
+        "status": "Online",
+        "latency": 477
+    },
+    {
+        "server": "0gg000.ir.ir.ir.meli-n12.info",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=0gg000.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+        "status": "Online",
+        "latency": 478
+    },
+    {
+        "server": "5.222.76.65",
+        "port": 8443,
+        "secret": "1603010200010001fc030386e24c3add",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=5.222.76.65&port=8443&secret=1603010200010001fc030386e24c3add",
+        "status": "Online",
+        "latency": 519
+    },
+    {
+        "server": "speed-speed.co.uk",
         "port": 443,
         "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=Rudmoain.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
         "status": "Online",
-        "latency": 569
+        "latency": 687
     },
     {
-        "server": "79.137.196.223",
-        "port": 14443,
-        "secret": "ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=79.137.196.223&port=14443&secret=ee9e28cf588967add684c5e759fea036d47777772e636c6f7564666c6172652e636f6d",
-        "status": "Online",
-        "latency": 729
-    },
-    {
-        "server": "iran.iranbetter.site",
-        "port": 9443,
-        "secret": "ee5bbe5c824f55984416905f38a0c7c7ed73332e616d617a6f6e6177732e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=iran.iranbetter.site&port=9443&secret=ee5bbe5c824f55984416905f38a0c7c7ed73332e616d617a6f6e6177732e636f6d",
-        "status": "Online",
-        "latency": 744
-    },
-    {
-        "server": "06udgvasl22jka013377.ir.meli-n13.info",
+        "server": "212.108.98.99.best-domain.ir",
         "port": 8443,
+        "secret": "00000000000000000000000000000000",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=212.108.98.99.best-domain.ir&port=8443&secret=00000000000000000000000000000000",
+        "status": "Online",
+        "latency": 927
+    },
+    {
+        "server": "1719ph1a.ir.ir.ir.meli-n12.info",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=1719ph1a.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+        "status": "Online",
+        "latency": 2753
+    },
+    {
+        "server": "5.222.75.82",
+        "port": 8443,
+        "secret": "1603010200010001fc030386e24c3add",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=5.222.75.82&port=8443&secret=1603010200010001fc030386e24c3add",
+        "status": "Online",
+        "latency": 2753
+    },
+    {
+        "server": "5.222.77.55",
+        "port": 8443,
+        "secret": "1603010200010001fc030386e24c3add",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=5.222.77.55&port=8443&secret=1603010200010001fc030386e24c3add",
+        "status": "Online",
+        "latency": 2753
+    },
+    {
+        "server": "91.107.151.60",
+        "port": 8443,
+        "secret": "dd79e344818749bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=91.107.151.60&port=8443&secret=dd79e344818749bd7ac519130220c25d09",
+        "status": "Online",
+        "latency": 2753
+    },
+    {
+        "server": "you.pelastic.co.uk",
+        "port": 443,
+        "secret": "ddc3b375786a3b9630e44cf87d2033a441",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=you.pelastic.co.uk&port=443&secret=ddc3b375786a3b9630e44cf87d2033a441",
+        "status": "Online",
+        "latency": 2898
+    },
+    {
+        "server": "5.222.63.181",
+        "port": 8443,
+        "secret": "1603010200010001fc030386e24c3add",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=5.222.63.181&port=8443&secret=1603010200010001fc030386e24c3add",
+        "status": "Online",
+        "latency": 2898
+    },
+    {
+        "server": "a2.callofdutyc.com",
+        "port": 2083,
+        "secret": "df9cb1eb497ea0e49d3b1af2cb774e6d",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=a2.callofdutyc.com&port=2083&secret=df9cb1eb497ea0e49d3b1af2cb774e6d",
+        "status": "Online",
+        "latency": 2931
+    },
+    {
+        "server": "176.117.107.91",
+        "port": 443,
+        "secret": "dd27729feca8dbcd8008c3fa4f12d92793",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=176.117.107.91&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793",
+        "status": "Online",
+        "latency": 2931
+    },
+    {
+        "server": "176.117.107.50",
+        "port": 443,
+        "secret": "dd27729feca8dbcd8008c3fa4f12d92793",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=176.117.107.50&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793",
+        "status": "Online",
+        "latency": 2931
+    },
+    {
+        "server": "hope.fastprx.co.uk",
+        "port": 2082,
+        "secret": "76a2652b198f51c549fc328176180bb6",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=hope.fastprx.co.uk&port=2082&secret=76a2652b198f51c549fc328176180bb6",
+        "status": "Online",
+        "latency": 3012
+    },
+    {
+        "server": "hide.sincevidaokthen.co.uk",
+        "port": 443,
+        "secret": "15b83ef5e77d275f178d060abf6abeca",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=hide.sincevidaokthen.co.uk&port=443&secret=15b83ef5e77d275f178d060abf6abeca",
+        "status": "Online",
+        "latency": 3038
+    },
+    {
+        "server": "iphone.sincevidaokthen.co.uk",
+        "port": 443,
+        "secret": "6fad7a2d1f258d09a776c9242ff16872",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872",
+        "status": "Online",
+        "latency": 3083
+    },
+    {
+        "server": "fandogh.co.uk",
+        "port": 4455,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=fandogh.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
+        "status": "Online",
+        "latency": 3316
+    },
+    {
+        "server": "naznazi.co.uk",
+        "port": 4455,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=naznazi.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
+        "status": "Online",
+        "latency": 3329
+    },
+    {
+        "server": "roto.sincevidaokthen.co.uk",
+        "port": 443,
+        "secret": "fdd43249ee326ee78fc3d8e8fdb1f2e7",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7",
+        "status": "Online",
+        "latency": 3389
+    },
+    {
+        "server": "pr.sincevidaokthen.co.uk",
+        "port": 443,
+        "secret": "ede6397df0e9f9e084513bc792cc4250",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=pr.sincevidaokthen.co.uk&port=443&secret=ede6397df0e9f9e084513bc792cc4250",
+        "status": "Online",
+        "latency": 3426
+    },
+    {
+        "server": "my.fastprx.co.uk",
+        "port": 2052,
+        "secret": "aea1191522c9b281d2633610a34e730d",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=my.fastprx.co.uk&port=2052&secret=aea1191522c9b281d2633610a34e730d",
+        "status": "Online",
+        "latency": 3469
+    },
+    {
+        "server": "176.117.107.149",
+        "port": 443,
+        "secret": "dd27729feca8dbcd8008c3fa4f12d92793",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=176.117.107.149&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793",
+        "status": "Online",
+        "latency": 3469
+    },
+    {
+        "server": "176.117.107.179",
+        "port": 443,
+        "secret": "dd27729feca8dbcd8008c3fa4f12d92793",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=176.117.107.179&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793",
+        "status": "Online",
+        "latency": 3469
+    },
+    {
+        "server": "its.fastprx.co.uk",
+        "port": 2086,
+        "secret": "d2289d65c760a8245e24ffc2e3a3ba27",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=its.fastprx.co.uk&port=2086&secret=d2289d65c760a8245e24ffc2e3a3ba27",
+        "status": "Online",
+        "latency": 3508
+    },
+    {
+        "server": "proxtstar.live",
+        "port": 443,
+        "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+        "status": "Online",
+        "latency": 3939
+    },
+    {
+        "server": "ultraproxy.shop",
+        "port": 443,
+        "secret": "eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275",
+        "status": "Online",
+        "latency": 4133
+    },
+    {
+        "server": "tazenafas.dingi3.co.uk",
+        "port": 4455,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=tazenafas.dingi3.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
+        "status": "Online",
+        "latency": 4224
+    },
+    {
+        "server": "ram7.co.uk",
+        "port": 4455,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=ram7.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
+        "status": "Online",
+        "latency": 4283
+    },
+    {
+        "server": "cdnsurf.org",
+        "port": 443,
+        "secret": "ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=cdnsurf.org&port=443&secret=ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275",
+        "status": "Online",
+        "latency": 4357
+    },
+    {
+        "server": "cdnpulse.org",
+        "port": 443,
+        "secret": "ee7e185e117250b203d3b1524c9199e5b0686f66662e7275",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=cdnpulse.org&port=443&secret=ee7e185e117250b203d3b1524c9199e5b0686f66662e7275",
+        "status": "Online",
+        "latency": 4551
+    },
+    {
+        "server": "cdnreef.com",
+        "port": 443,
+        "secret": "ee96241d36a66d29c9e5d94ab66867c209686f66662e7275",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=cdnreef.com&port=443&secret=ee96241d36a66d29c9e5d94ab66867c209686f66662e7275",
+        "status": "Online",
+        "latency": 4743
+    },
+    {
+        "server": "matrixxx.wtf",
+        "port": 443,
+        "secret": "ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466",
+        "status": "Online",
+        "latency": 4910
+    },
+    {
+        "server": "91.107.172.243",
+        "port": 8443,
+        "secret": "dd79e344818749bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=91.107.172.243&port=8443&secret=dd79e344818749bd7ac519130220c25d09",
+        "status": "Online",
+        "latency": 4910
+    },
+    {
+        "server": "91.107.182.41",
+        "port": 8443,
+        "secret": "dd79e344818749bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=91.107.182.41&port=8443&secret=dd79e344818749bd7ac519130220c25d09",
+        "status": "Online",
+        "latency": 4910
+    },
+    {
+        "server": "matrixxx.vip",
+        "port": 443,
+        "secret": "eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970",
+        "status": "Online",
+        "latency": 5050
+    },
+    {
+        "server": "38.107.237.105",
+        "port": 443,
+        "secret": "ee4eaca94ad2fb0adac3c5e586a8041cad7777772e676f6f676c652e636f6d",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=38.107.237.105&port=443&secret=ee4eaca94ad2fb0adac3c5e586a8041cad7777772e676f6f676c652e636f6d",
+        "status": "Online",
+        "latency": 5085
+    },
+    {
+        "server": "siya.sabzeshop.ir",
+        "port": 2026,
+        "secret": "00000000000000000000000000000000",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=siya.sabzeshop.ir&port=2026&secret=00000000000000000000000000000000",
+        "status": "Offline",
+        "latency": null
+    },
+    {
+        "server": "31.hide.newflamingodomain.co.uk",
+        "port": 8443,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=31.hide.newflamingodomain.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+        "status": "Offline",
+        "latency": null
+    },
+    {
+        "server": "jadaid.pspro9.co.uk",
+        "port": 4455,
+        "secret": "dd104462821249bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=jadaid.pspro9.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09",
+        "status": "Offline",
+        "latency": null
+    },
+    {
+        "server": "85.133.194.17.prowa.ir",
+        "port": 9090,
         "secret": "104462821249bd7ac519130220c25d09",
         "type": "MTProto",
-        "tg_url": "tg:\/\/proxy?server=06udgvasl22jka013377.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09",
-        "status": "Online",
-        "latency": 762
-    },
-    {
-        "server": "bshejsjeiwi.co.uk",
-        "port": 443,
-        "secret": "ee1603010200010001fc030386e24c3add6d656469612e737465616d706f77657265642e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=bshejsjeiwi.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add6d656469612e737465616d706f77657265642e636f6d",
-        "status": "Online",
-        "latency": 918
-    },
-    {
-        "server": "198.199.120.58",
-        "port": 443,
-        "secret": "9c1d9ff498b2baa7cba0b0336239f509",
-        "type": "MTProto",
-        "tg_url": "tg:\/\/proxy?server=198.199.120.58&port=443&secret=9c1d9ff498b2baa7cba0b0336239f509",
-        "status": "Online",
-        "latency": 918
-    },
-    {
-        "server": "opeenhostings.co.uk.",
-        "port": 443,
-        "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=opeenhostings.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "status": "Online",
-        "latency": 1075
-    },
-    {
-        "server": "beest-sellerst.co.uk.",
-        "port": 443,
-        "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=beest-sellerst.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "status": "Online",
-        "latency": 1089
-    },
-    {
-        "server": "hub.savelyev.click",
-        "port": 443,
-        "secret": "ee609a2ad7e277c6eb2dd39767e12777b86875622e736176656c7965762e636c69636b",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=hub.savelyev.click&port=443&secret=ee609a2ad7e277c6eb2dd39767e12777b86875622e736176656c7965762e636c69636b",
-        "status": "Online",
-        "latency": 1243
-    },
-    {
-        "server": "srv.savelyev.click",
-        "port": 443,
-        "secret": "ee966bd27e82ca84e00f7dcf1eecd7237c7372762e736176656c7965762e636c69636b",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=srv.savelyev.click&port=443&secret=ee966bd27e82ca84e00f7dcf1eecd7237c7372762e736176656c7965762e636c69636b",
-        "status": "Online",
-        "latency": 5763
-    },
-    {
-        "server": "bezan-roo.connectina.co.uk.",
-        "port": 443,
-        "secret": "eeddffffffc5a1168b2ff3eba31cbfffff7765622e62616c652e6169",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=bezan-roo.connectina.co.uk.&port=443&secret=eeddffffffc5a1168b2ff3eba31cbfffff7765622e62616c652e6169",
-        "status": "Online",
-        "latency": 6108
-    },
-    {
-        "server": "iran.lv426.co.uk.",
-        "port": 443,
-        "secret": "eeddffffffc5a1168b2ff3eba31cbfffff7765622e62616c652e6169",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=iran.lv426.co.uk.&port=443&secret=eeddffffffc5a1168b2ff3eba31cbfffff7765622e62616c652e6169",
-        "status": "Online",
-        "latency": 6187
-    },
-    {
-        "server": "iran-download.shentaichiacademy.co.uk.",
-        "port": 443,
-        "secret": "eeddffffffc5a1168b2ff3eba31cbfffff7765622e62616c652e6169",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=iran-download.shentaichiacademy.co.uk.&port=443&secret=eeddffffffc5a1168b2ff3eba31cbfffff7765622e62616c652e6169",
-        "status": "Online",
-        "latency": 6232
-    },
-    {
-        "server": "login.kerfilia.info",
-        "port": 6775,
-        "secret": "eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=login.kerfilia.info&port=6775&secret=eee9a4f23b1d768c04a8d7f39120ca5b6e626973636f7474692e79656b74616e65742e636f6d",
-        "status": "Online",
-        "latency": 10817
-    },
-    {
-        "server": "adieu.shmelproxy.top",
-        "port": 443,
-        "secret": "ee6a0333c1db3f8eaba5c76731a44203b6617669746f2e7275",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=adieu.shmelproxy.top&port=443&secret=ee6a0333c1db3f8eaba5c76731a44203b6617669746f2e7275",
-        "status": "Online",
-        "latency": 10971
-    },
-    {
-        "server": "ad4.arixo.shop",
-        "port": 443,
-        "secret": "eec699329f2f8c2d33cd1e1a9f10e5d32d6164312e617269786f2e73686f70",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=ad4.arixo.shop&port=443&secret=eec699329f2f8c2d33cd1e1a9f10e5d32d6164312e617269786f2e73686f70",
-        "status": "Online",
-        "latency": 11053
-    },
-    {
-        "server": "167-233-163-149.nip.io",
-        "port": 443,
-        "secret": "ee93bd45ba1c67dd629f27c65c2a222ca1646967696b616c612e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=167-233-163-149.nip.io&port=443&secret=ee93bd45ba1c67dd629f27c65c2a222ca1646967696b616c612e636f6d",
-        "status": "Online",
-        "latency": 11075
-    },
-    {
-        "server": "ad3.arixo.shop",
-        "port": 443,
-        "secret": "ee722fba8d97b9027b5fc4deb041b290cb6164332e617269786f2e73686f70",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=ad3.arixo.shop&port=443&secret=ee722fba8d97b9027b5fc4deb041b290cb6164332e617269786f2e73686f70",
-        "status": "Online",
-        "latency": 11254
-    },
-    {
-        "server": "sisu.proxytales.life",
-        "port": 443,
-        "secret": "ee6a0333c1db3f8eaba5c76731a44203b6617669746f2e7275",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=sisu.proxytales.life&port=443&secret=ee6a0333c1db3f8eaba5c76731a44203b6617669746f2e7275",
-        "status": "Online",
-        "latency": 11267
-    },
-    {
-        "server": "Suodbo.co.uk.",
-        "port": 443,
-        "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=Suodbo.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "status": "Online",
-        "latency": 11288
-    },
-    {
-        "server": "proxy.lodkirmm.ru",
-        "port": 8443,
-        "secret": "ee16309abd572d284b309ef26bd7a3f685d0b7d0ba70726f78792e6c6f646b69726d6d2e7275",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=proxy.lodkirmm.ru&port=8443&secret=ee16309abd572d284b309ef26bd7a3f685d0b7d0ba70726f78792e6c6f646b69726d6d2e7275",
-        "status": "Online",
-        "latency": 11302
-    },
-    {
-        "server": "zilch.chunkycorp.shop",
-        "port": 443,
-        "secret": "ee6a0333c1db3f8eaba5c76731a44203b6617669746f2e7275",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=zilch.chunkycorp.shop&port=443&secret=ee6a0333c1db3f8eaba5c76731a44203b6617669746f2e7275",
-        "status": "Online",
-        "latency": 11837
-    },
-    {
-        "server": "ad2.arixo.shop",
-        "port": 443,
-        "secret": "eed09b88cbbd4e744865b890e5a0bd26876164322e617269786f2e73686f70",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=ad2.arixo.shop&port=443&secret=eed09b88cbbd4e744865b890e5a0bd26876164322e617269786f2e73686f70",
-        "status": "Online",
-        "latency": 11850
-    },
-    {
-        "server": "googel.alo-otp.info.",
-        "port": 25565,
-        "secret": "ee104462821249bd7ac519130220c25d0963646e2e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=googel.alo-otp.info.&port=25565&secret=ee104462821249bd7ac519130220c25d0963646e2e79656b74616e65742e636f6d",
-        "status": "Online",
-        "latency": 11865
-    },
-    {
-        "server": "fresh.t-proxy.info.",
-        "port": 25565,
-        "secret": "ee104462821249bd7ac519130220c25d0963646e2e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=fresh.t-proxy.info.&port=25565&secret=ee104462821249bd7ac519130220c25d0963646e2e79656b74616e65742e636f6d",
-        "status": "Online",
-        "latency": 12017
-    },
-    {
-        "server": "media3.happtg.org",
-        "port": 443,
-        "secret": "ee8fc9c7632b344b1b76639c501ae7cfb5766b2e7275",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=media3.happtg.org&port=443&secret=ee8fc9c7632b344b1b76639c501ae7cfb5766b2e7275",
-        "status": "Online",
-        "latency": 12038
-    },
-    {
-        "server": "media2.happtg.org",
-        "port": 443,
-        "secret": "ee95aa916bd319beb312cc6ba9b2c5aef8766b2e7275",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=media2.happtg.org&port=443&secret=ee95aa916bd319beb312cc6ba9b2c5aef8766b2e7275",
-        "status": "Online",
-        "latency": 12053
-    },
-    {
-        "server": "media1.happtg.org",
-        "port": 443,
-        "secret": "ee73e7d7fe41b49d9091f78c8c92c22de4766b2e7275",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=media1.happtg.org&port=443&secret=ee73e7d7fe41b49d9091f78c8c92c22de4766b2e7275",
-        "status": "Online",
-        "latency": 12205
-    },
-    {
-        "server": "ad1.arixo.shop",
-        "port": 443,
-        "secret": "eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70",
-        "status": "Online",
-        "latency": 12360
-    },
-    {
-        "server": "petrichor.slarkfat.icu",
-        "port": 443,
-        "secret": "ee6a0333c1db3f8eaba5c76731a44203b6617669746f2e7275",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=petrichor.slarkfat.icu&port=443&secret=ee6a0333c1db3f8eaba5c76731a44203b6617669746f2e7275",
-        "status": "Online",
-        "latency": 12394
-    },
-    {
-        "server": "Hel-hi.co.uk.",
-        "port": 443,
-        "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "status": "Online",
-        "latency": 12597
-    },
-    {
-        "server": "Speed-speed.co.uk.",
-        "port": 443,
-        "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d",
-        "status": "Online",
-        "latency": 12620
-    },
-    {
-        "server": "mc-ssh.t-proxyru.info.",
-        "port": 25565,
-        "secret": "ee104462821249bd7ac519130220c25d0963646e2e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=mc-ssh.t-proxyru.info.&port=25565&secret=ee104462821249bd7ac519130220c25d0963646e2e79656b74616e65742e636f6d",
-        "status": "Online",
-        "latency": 12627
-    },
-    {
-        "server": "dev.nowabst.net",
-        "port": 853,
-        "secret": "ee54079943a5db4dc9163650c09dfc806d766b2e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=dev.nowabst.net&port=853&secret=ee54079943a5db4dc9163650c09dfc806d766b2e636f6d",
-        "status": "Online",
-        "latency": 12640
-    },
-    {
-        "server": "api.nowabst.net",
-        "port": 853,
-        "secret": "ee4b0955a40972e28dc3e76df92e9a3f1e766b2e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=api.nowabst.net&port=853&secret=ee4b0955a40972e28dc3e76df92e9a3f1e766b2e636f6d",
-        "status": "Online",
-        "latency": 12665
-    },
-    {
-        "server": "br.nowabst.net",
-        "port": 443,
-        "secret": "eefdf6175e50069c01bd22d786534aa2b2766b2e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=br.nowabst.net&port=443&secret=eefdf6175e50069c01bd22d786534aa2b2766b2e636f6d",
-        "status": "Online",
-        "latency": 12689
-    },
-    {
-        "server": "permiiium.lavazemi2.co.uk",
-        "port": 2096,
-        "secret": "ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=permiiium.lavazemi2.co.uk&port=2096&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d",
-        "status": "Online",
-        "latency": 12704
-    },
-    {
-        "server": "185.23.19.7",
-        "port": 443,
-        "secret": "61df1273266dd9a8f1d0b5785bd83d90",
-        "type": "MTProto",
-        "tg_url": "tg:\/\/proxy?server=185.23.19.7&port=443&secret=61df1273266dd9a8f1d0b5785bd83d90",
-        "status": "Online",
-        "latency": 12721
-    },
-    {
-        "server": "yarypple.co.uk",
-        "port": 443,
-        "secret": "ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=yarypple.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d",
+        "tg_url": "tg://proxy?server=85.133.194.17.prowa.ir&port=9090&secret=104462821249bd7ac519130220c25d09",
         "status": "Offline",
         "latency": null
     },
     {
-        "server": "yektanet.iranbetter.site",
-        "port": 8443,
-        "secret": "ee26b5d67e69dc5cad703076a2e6967cb863646e2e79656b74616e65742e636f6d",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=yektanet.iranbetter.site&port=8443&secret=ee26b5d67e69dc5cad703076a2e6967cb863646e2e79656b74616e65742e636f6d",
+        "server": "85.133.194.18.prowa.ir",
+        "port": 9090,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=85.133.194.18.prowa.ir&port=9090&secret=104462821249bd7ac519130220c25d09",
         "status": "Offline",
         "latency": null
     },
     {
-        "server": "openhostings.co.uk.",
+        "server": "85.133.194.19.prowa.ir",
+        "port": 9090,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=85.133.194.19.prowa.ir&port=9090&secret=104462821249bd7ac519130220c25d09",
+        "status": "Offline",
+        "latency": null
+    },
+    {
+        "server": "85.133.194.20.prowa.ir",
+        "port": 9090,
+        "secret": "104462821249bd7ac519130220c25d09",
+        "type": "MTProto",
+        "tg_url": "tg://proxy?server=85.133.194.20.prowa.ir&port=9090&secret=104462821249bd7ac519130220c25d09",
+        "status": "Offline",
+        "latency": null
+    },
+    {
+        "server": "gram.blog",
+        "port": 853,
+        "secret": "ee695c0e4188358e4ebb6d7a489185f6a96d742e6772616d2e796f75",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=gram.blog&port=853&secret=ee695c0e4188358e4ebb6d7a489185f6a96d742e6772616d2e796f75",
+        "status": "Offline",
+        "latency": null
+    },
+    {
+        "server": "mtproxygram.lol",
+        "port": 853,
+        "secret": "ee608f40eb7d1aad1fbc6405c5ed2669616d742e6d7470726f78796772616d2e6f6e6c696e65",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=mtproxygram.lol&port=853&secret=ee608f40eb7d1aad1fbc6405c5ed2669616d742e6d7470726f78796772616d2e6f6e6c696e65",
+        "status": "Offline",
+        "latency": null
+    },
+    {
+        "server": "65.109.178.37",
+        "port": 8443,
+        "secret": "dd79e344818749bd7ac519130220c25d09",
+        "type": "Secure",
+        "tg_url": "tg://proxy?server=65.109.178.37&port=8443&secret=dd79e344818749bd7ac519130220c25d09",
+        "status": "Offline",
+        "latency": null
+    },
+    {
+        "server": "help.joumalanet.co.uk",
         "port": 443,
-        "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6",
-        "type": "MTProto TLS",
-        "tg_url": "tg:\/\/proxy?server=openhostings.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6",
+        "secret": "eef0eeb0bd9adc4fd4a93994ee3b2a216b7765622e62616c652e6169",
+        "type": "TLS",
+        "tg_url": "tg://proxy?server=help.joumalanet.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b7765622e62616c652e6169",
         "status": "Offline",
         "latency": null
     }
